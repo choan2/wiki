@@ -127,4 +127,4 @@ grep "^## \[" wiki/log.md | tail -5      # 최근 이력
 - 권장 Obsidian 플러그인: `obsidian-git`(자동 커밋·동기화), `dataview`(프론트매터 질의)
 - 코어 활성 권장: 그래프 뷰, 백링크, 속성(Properties)
 - 검색 엔진 없음. 페이지 수백 개까지는 `index.md` + Obsidian 검색으로 충분하다.
-- git 원격: (있으면 적는다)
+- git 원격: `origin` = https://github.com/choan2/wiki.git (브랜치 `main`). `raw/` 는 제외되므로 별도 백업한다.
