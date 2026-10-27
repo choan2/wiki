@@ -51,3 +51,8 @@ og:image는 절대 URL이 필요한데 운영 도메인이 없어 index.php에�
 
 CMYK+ICC JPEG 시안은 GDI+ 가 프로필을 무시해 색이 틀어지므로 WPF ColorConvertedBitmap 으로 sRGB 변환해 영역 최빈값을 뽑는다(판별: SOF 컴포넌트 4 + ICC_PROFILE).
 오버레이 버튼은 UIA 에 안 잡혀 화면 클릭이 필요하며, 맨 위 창 검사·TOPMOST·PrintWindow 로 다른 창을 건드리지 않게 한다. 카드형 PDF 는 PdfSharp 에 시안 픽셀 좌표 배율을 걸어 직접 그린다.
+
+## [2026-10-27] session | TED 고정 출력 사양 확인과 Debug/Release 구성·접근성 옵션 적용 시점
+
+고정 출력 중 비고정 신호의 그래프가 비는 것은 기준 문서 23p 사양이라, 넣었던 수정을 원복했다. 고치기 전에 사양 문서를 확인하는 것과 체크박스를 공유하는 세 기능의 부수효과를 남겼다.
+Debug/Release 산출물이 따로인 점, ScottPlot 중버튼 복귀를 버튼으로 둔 이유, 접근성 배율이 안 닿는 세 경로, .NET 8 유지 결정과 재검토 트리거를 기록했다.
